@@ -1,5 +1,5 @@
 {
-	"name": "vite-react-template",
+	"name": "tech-news-pwa",
 	"description": "A template for building a React application with Vite, Hono, and Cloudflare Workers",
 	"cloudflare": {
 		"label": "Vite React Template",
@@ -42,5 +42,6 @@
 		"lint": "eslint .",
 		"preview": "npm run build && vite preview"
 	},
-	"type": "module"
+	"type": "module",
+	"packageManager": "pnpm@10.8.1"
 }
