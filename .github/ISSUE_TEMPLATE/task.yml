@@ -1,0 +1,28 @@
+name: タスク
+description: 機能の追加、不具合の修正、設定の変更など、1つのPRで終わる作業
+body:
+  - type: textarea
+    id: background
+    attributes:
+      label: 背景
+      description: なぜこの作業が必要か。困っていること、きっかけ、関連する設計書の箇所など
+    validations:
+      required: true
+  - type: textarea
+    id: tasks
+    attributes:
+      label: やること
+      description: 具体的な作業を箇条書きで。1つのPRに収まる量にする
+      value: |
+        - 
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: 完了条件
+      description: 何を確かめれば完了と言えるか。コマンドの結果や画面での確認など、第三者が判定できる形で書く
+      value: |
+        - [ ] 
+    validations:
+      required: true
